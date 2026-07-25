@@ -2,6 +2,15 @@ cmake_minimum_required(VERSION 4.2)
 project(Ozone)
 
 set(CMAKE_CXX_STANDARD 26)
+set(CMAKE_CXX_FLAGS_RELEASE "-O3")
+set(CMAKE_BUILD_TYPE Release)
+
+# UTF-8 인코딩 설정 (Windows MinGW 대응)
+if(MINGW)
+    add_compile_options(-finput-charset=UTF-8 -fexec-charset=UTF-8)
+elseif(MSVC)
+    add_compile_options(/utf-8)
+endif()
 
 add_executable(Ozone main.cpp
         commands/help.cpp
@@ -10,3 +19,18 @@ add_executable(Ozone main.cpp
         commands/hardware.cpp
         commands.hpp
         commands/ozoneshell.cpp)
+
+file(READ "${CMAKE_CURRENT_SOURCE_DIR}/version.json" JSON_FILE_CONTENT)
+
+string(JSON OZONE_VERSION GET "${JSON_FILE_CONTENT}" "OzoneVersion")
+
+# Make OZONE_VERSION available to configure_file as @OzoneVersion@
+set(OzoneVersion "${OZONE_VERSION}")
+
+configure_file(
+        "${CMAKE_CURRENT_SOURCE_DIR}/version.h.in"
+        "${CMAKE_CURRENT_BINARY_DIR}/generated/version.h"
+        @ONLY
+)
+
+target_include_directories(Ozone PRIVATE "${CMAKE_CURRENT_BINARY_DIR}/generated")

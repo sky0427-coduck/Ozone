@@ -1,0 +1,7 @@
+#ifndef VERSION_H
+#define VERSION_H
+
+// CMake가 빌드할 때 @PROJECT_VERSION@ 부분을 json에서 읽은 값으로 치환합니다.
+#define PROGRAM_VERSION "@OzoneVersion@"
+
+#endif
