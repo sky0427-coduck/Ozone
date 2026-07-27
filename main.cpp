@@ -19,7 +19,7 @@ int main(int argc, char* argv[]) {
         return 1;
     }
 
-    // 첫 번째 인자 문자열을 std::string으로 변환하여 비교
+
     std::string command = argv[1];
 
     if (command == "-v" || command == "--version") {
@@ -31,7 +31,14 @@ int main(int argc, char* argv[]) {
         // stop 관련 작업 수행
     }
     else if (command == "--help" || command == "-help") {
-        
+        std::cout << "Ozone CLI is existed for you to use computers smart and efficiency.\n"
+                     "CLI(Powershell, bash, zsh, cmd) command usage : ozone [function] [arguments]\n"
+                     "[function]\n"
+                     "  solve : cam call solving system about networks, hardware and other various problems.\n\n"
+                     "[argument]\n"
+                     "  -v, --version : can see your ozone version.\n"
+                     "  --shutdown, -off : stop the ozone process.\n"
+                     "  --help, -help : showing many arguments and commands."<< std::endl;
     }
 
     else {
