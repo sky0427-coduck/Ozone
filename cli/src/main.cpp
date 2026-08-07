@@ -15,7 +15,7 @@ int main(int argc, char* argv[]) {
 
     // 인자가 프로그램 이름(1개)만 들어온 경우
     if (argc < 2) {
-        std::cout << "사용법: " << argv[0] << " [인자값]" << std::endl;
+        std::cout << "Usage: " << " ozone [arg]" << std::endl;
         return 1;
     }
 
@@ -23,7 +23,7 @@ int main(int argc, char* argv[]) {
     std::string command = argv[1];
 
     if (command == "-v" || command == "--version") {
-        std::cout << "Ozone ver." << PROGRAM_VERSION << std::endl;
+        std::cout << "Ozone ver. " << PROGRAM_VERSION << std::endl;
 
     }
     else if (command == "--shutdown" || command == "-off") {
@@ -31,10 +31,10 @@ int main(int argc, char* argv[]) {
         // stop 관련 작업 수행
     }
     else if (command == "--help" || command == "-help") {
-        std::cout << "Ozone CLI is existed for you to use computers smart and efficiency.\n"
-                     "CLI(Powershell, bash, zsh, cmd) command usage : ozone [function] [arguments]\n"
+        std::cout << "Ozone CLI - A smart assistant for your computer.\n\n"
+                     "CLI(Powershell, bash, zsh, cmd) command usage : ozone [function] [arguments]\n\n"
                      "[function]\n"
-                     "  solve : cam call solving system about networks, hardware and other various problems.\n\n"
+                     "  solve : can call the solving system for networks, hardware, and other problems.\n\n"
                      "[argument]\n"
                      "  -v, --version : can see your ozone version.\n"
                      "  --shutdown, -off : stop the ozone process.\n"

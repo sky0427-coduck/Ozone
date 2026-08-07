@@ -1,4 +1,5 @@
 Ozone: 컴퓨터 정보를 표시. 문제해결 솔루셔너.(COMMANDS.md, README.md 참고)
+벤치마커
 
 <구현방식>
 1. 먼저 PowerShell 등을 쓴 shell 내에서 명령어 입력.

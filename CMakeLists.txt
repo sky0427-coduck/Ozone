@@ -12,7 +12,7 @@ elseif(MSVC)
     add_compile_options(/utf-8)
 endif()
 
-add_executable(Ozone main.cpp
+add_executable(ozone cli/src/main.cpp
         commands/help.cpp
         commands/info.cpp
         commands/version.cpp
@@ -33,4 +33,10 @@ configure_file(
         @ONLY
 )
 
-target_include_directories(Ozone PRIVATE "${CMAKE_CURRENT_BINARY_DIR}/generated")
+target_include_directories(ozone PRIVATE "${CMAKE_CURRENT_BINARY_DIR}/generated")
+
+set_target_properties(ozone PROPERTIES
+        RUNTIME_OUTPUT_DIRECTORY "${CMAKE_SOURCE_DIR}/bin"
+        RUNTIME_OUTPUT_DIRECTORY_DEBUG "${CMAKE_SOURCE_DIR}/bin"
+        RUNTIME_OUTPUT_DIRECTORY_RELEASE "${CMAKE_SOURCE_DIR}/bin"
+)
