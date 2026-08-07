@@ -13,12 +13,18 @@ elseif(MSVC)
 endif()
 
 add_executable(ozone cli/src/main.cpp
-        commands/help.cpp
-        commands/info.cpp
-        commands/version.cpp
-        commands/hardware.cpp
-        commands.hpp
-        commands/ozoneshell.cpp)
+        cli/src/commands/help.cpp
+        cli/src/commands/info.cpp
+        cli/src/commands/version.cpp
+        cli/src/commands/hardware/hardware.cpp
+        cli/src/include/commands.hpp
+        cli/src/commands/ozoneshell.cpp
+        cli/src/include/commands.hpp
+        cli/src/include/colors.hpp
+        cli/src/commands/hardware/cpu.cpp
+        cli/src/commands/hardware/memory.cpp
+        cli/src/commands/hardware/storage.cpp
+)
 
 file(READ "${CMAKE_CURRENT_SOURCE_DIR}/version.json" JSON_FILE_CONTENT)
 

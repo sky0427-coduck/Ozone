@@ -1,6 +1,7 @@
 #include <iostream>
 #include <string>
 #include "version.h"
+#include "include/commands.hpp"
 
 #ifdef _WIN32
 #include <windows.h>
@@ -22,11 +23,11 @@ int main(int argc, char* argv[]) {
 
     std::string command = argv[1];
 
-    if (command == "-v" || command == "--version") {
+    if (command == "-v" || command == "--version" || command == "version") {
         std::cout << "Ozone ver. " << PROGRAM_VERSION << std::endl;
 
     }
-    else if (command == "--shutdown" || command == "-off") {
+    else if (command == "--shutdown" || command == "off") {
         std::cout << "Ozone CLI off." << std::endl;
         // stop 관련 작업 수행
     }
@@ -39,6 +40,25 @@ int main(int argc, char* argv[]) {
                      "  -v, --version : can see your ozone version.\n"
                      "  --shutdown, -off : stop the ozone process.\n"
                      "  --help, -help : showing many arguments and commands."<< std::endl;
+    }
+
+    else if (command == "hardware" || command == "--hardware") {
+        if(argc == 2)
+        {
+            hardware();
+        }
+        else if(strcmp(argv[2], "cpu") == 0)
+        {
+            scanCPU();
+        }
+        else if(strcmp(argv[2], "storage") == 0 || strcmp(argv[2], "disk") == 0)
+        {
+            scanStorage();
+        }
+        else if(strcmp(argv[2], "memory") == 0 || strcmp(argv[2], "ram") == 0)
+        {
+            scanMemory();
+        }
     }
 
     else {
