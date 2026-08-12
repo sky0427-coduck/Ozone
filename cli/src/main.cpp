@@ -61,6 +61,33 @@ int main(int argc, char* argv[]) {
         }
     }
 
+
+    else if (command == "detect" || command == "-detect" ) {
+        if(argc == 2)
+        {
+            detect();
+        }
+        else if(strcmp(argv[2], "malware") == 0)
+        {
+            scanMalware();
+        }
+        else if(strcmp(argv[2], "registry") == 0 || strcmp(argv[2], "registry") == 0)
+        {
+            scanRegistry();
+        }
+        else if(strcmp(argv[2], "performance") == 0 || strcmp(argv[2], "issue") == 0)
+        {
+            scanPerformanceIssues();
+        }
+        else if(strcmp(argv[2], "bluescreen") == 0 || strcmp(argv[2], "freeze") == 0)
+        {
+            bluescreen();
+        }
+        else if(strcmp(argv[2], "request") == 0 || strcmp(argv[2], "nonrequest") == 0) {
+            non_request();
+        }
+    }
+
     else {
         std::cout << "Unknown command: " << command << std::endl;
     }

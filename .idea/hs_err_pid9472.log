@@ -1,0 +1,253 @@
+#
+# A fatal error has been detected by the Java Runtime Environment:
+#
+#  EXCEPTION_ACCESS_VIOLATION (0xc0000005) at pc=0x00007ffb09871b0a, pid=9472, tid=15184
+#
+# JRE version:  (21.0.11+1) (build )
+# Java VM: OpenJDK 64-Bit Server VM (21.0.11+1-b1163.116, mixed mode, sharing, tiered, compressed class ptrs, unknown gc, windows-amd64)
+# Problematic frame:
+# C  [jimage.dll+0x1b0a]
+#
+# No core dump will be written. Minidumps are not enabled by default on client versions of Windows
+#
+#
+
+---------------  S U M M A R Y ------------
+
+Command Line: 
+
+Host: AMD Ryzen 5 5600G with Radeon Graphics         , 12 cores, 15G,  Windows 11 , 64 bit Build 26100 (10.0.26100.8875)
+Time: Sun Aug  9 17:29:33 2026 elapsed time: 0.020511 seconds (0d 0h 0m 0s)
+
+---------------  T H R E A D  ---------------
+
+Current thread is native thread
+
+Stack: [0x0000002e80a00000,0x0000002e80b00000],  sp=0x0000002e80afe2d0,  free space=1016k
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+C  [jimage.dll+0x1b0a]
+C  [jimage.dll+0x1c93]
+C  [jimage.dll+0x2581]
+V  [jvm.dll+0x22a262]
+V  [jvm.dll+0xcdbb0]
+V  [jvm.dll+0x87e223]
+V  [jvm.dll+0x4649b1]
+V  [jvm.dll+0x466651]
+C  [jli.dll+0x52f4]
+C  [ucrtbase.dll+0x2cd30]
+C  [KERNEL32.DLL+0x2e957]
+C  [ntdll.dll+0xaad6c]
+
+
+siginfo: EXCEPTION_ACCESS_VIOLATION (0xc0000005), reading address 0x0000000000018c50
+
+
+Registers:
+RAX=0x00007ffb09874298, RBX=0x0000002e80afe3c1, RCX=0x00007ffb09876000, RDX=0x000000000000630d
+RSP=0x0000002e80afe2d0, RBP=0x0000002e80afe3c0, RSI=0x0000000000007227, RDI=0x0000002e80afe3c0
+R8 =0x000000000000001c, R9 =0x00007ffb09876000, R10=0x00007ffaa70a0000, R11=0x8101010101010100
+R12=0x0000000000000000, R13=0x000001a7f1cf3d72, R14=0x0000002e80aff430, R15=0x00007ffaa22cca00
+RIP=0x00007ffb09871b0a, EFLAGS=0x0000000000010213
+
+XMM[0]=0x0000000000000000 0x0000000000000000
+XMM[1]=0x2f6d762f6c616e72 0x65746e692f6b646a
+XMM[2]=0x736e6f6974706f2f 0x6d762f6c616e7265
+XMM[3]=0x0000000000000000 0x0000000000000000
+XMM[4]=0x0000000000000000 0x0000000000000000
+XMM[5]=0x0000000000000000 0x0000000000000000
+XMM[6]=0x0000000000000000 0x0000000000000000
+XMM[7]=0x0000000000000000 0x0000000000000000
+XMM[8]=0x0000000000000000 0x0000000000000000
+XMM[9]=0x0000000000000000 0x0000000000000000
+XMM[10]=0x0000000000000000 0x0000000000000000
+XMM[11]=0x0000000000000000 0x0000000000000000
+XMM[12]=0x0000000000000000 0x0000000000000000
+XMM[13]=0x0000000000000000 0x0000000000000000
+XMM[14]=0x0000000000000000 0x0000000000000000
+XMM[15]=0x0000000000000000 0x0000000000000000
+  MXCSR=0x00001f80
+
+
+Top of Stack: (sp=0x0000002e80afe2d0)
+0x0000002e80afe2d0:   0064006e00690077 0000002e80afe798   w.i.n.d.........
+0x0000002e80afe2e0:   006d006d006f0063 0063002d006e006f   c.o.m.m.o.n.-.c.
+0x0000002e80afe2f0:   000001a7f1cfa0c0 00007ffb09871c93   ................
+0x0000002e80afe300:   0000000000000009 000001a7f1cfa0c0   ................
+0x0000002e80afe310:   0063006300340034 0066006400310066   4.4.c.c.f.1.d.f.
+0x0000002e80afe320:   0030002e0036005f 003100360032002e   _.6...0...2.6.1.
+0x0000002e80afe330:   0038002e00300030 005f003500370038   0.0...8.8.7.5._.
+0x0000002e80afe340:   0000006a006f006e 003000650033005f   n.o.j..._.3.e.0.
+0x0000002e80afe350:   0034006400350064 0032003300650032   d.5.d.4.2.e.3.2.
+0x0000002e80afe360:   0000e8dba01261c1 003a0043003b0064   .a......d.;.C.:.
+0x0000002e80afe370:   00007ffaa22a9ff0 0000000000000017   ..*.............
+0x0000002e80afe380:   000001a7f1cfa0c0 0000002e80aff430   ........0.......
+0x0000002e80afe390:   0000000000000009 00007ffb09872581   .........%......
+0x0000002e80afe3a0:   00610063006f004c 0065004a005c006c   L.o.c.a.l.\.J.e.
+0x0000002e80afe3b0:   000001a7f1dcd340 005c0073006e0069   @.......i.n.s.\.
+0x0000002e80afe3c0:   61622e6176616a2f 692f6b646a2f6573   /java.base/jdk/i
+0x0000002e80afe3d0:   2f6c616e7265746e 6f6974706f2f6d76   nternal/vm/optio
+0x0000002e80afe3e0:   006e00650000736e 006a005c00730074   ns..e.n.t.s.\.j.
+0x0000002e80afe3f0:   00650069006e0075 003900360032005c   u.n.i.e.\.2.6.9.
+0x0000002e80afe400:   000001a7f1dcd340 0075006a005c0030   @.......0.\.j.u.
+0x0000002e80afe410:   005c00650069006e 0074006e00750072   n.i.e.\.r.u.n.t.
+0x0000002e80afe420:   005c0065006d0069 005c006e00690062   i.m.e.\.b.i.n.\.
+0x0000002e80afe430:   0076007200650073 0000000000720065   s.e.r.v.e.r.....
+0x0000002e80afe440:   0000000000000000 0000000000000000   ................
+0x0000002e80afe450:   0000000000000000 0000000000000000   ................
+0x0000002e80afe460:   0000000000000000 0000000000000000   ................
+0x0000002e80afe470:   0000000000000000 0000000000000000   ................
+0x0000002e80afe480:   0000000000000000 0000000000000000   ................
+0x0000002e80afe490:   0000000000000000 0000000000000000   ................
+0x0000002e80afe4a0:   0000000000000000 0000000000000000   ................
+0x0000002e80afe4b0:   0000000000000000 0000000000000000   ................
+0x0000002e80afe4c0:   0000000000000000 0000000000000001   ................
+
+Instructions: (pc=0x00007ffb09871b0a)
+0x00007ffb09871a0a:   8a 05 00 46 00 00 f6 d8 48 1b d2 48 83 e2 d8 48
+0x00007ffb09871a1a:   8b 54 1a 40 e8 c1 0e 00 00 48 c7 43 48 00 00 00
+0x00007ffb09871a2a:   00 8b 4b 0c 83 f9 ff 74 0c e8 f4 0c 00 00 c7 43
+0x00007ffb09871a3a:   0c ff ff ff ff 48 8b 4b 70 48 85 c9 74 12 ba 10
+0x00007ffb09871a4a:   00 00 00 e8 12 0f 00 00 48 c7 43 70 00 00 00 00
+0x00007ffb09871a5a:   48 83 c4 20 5b c3 40 53 48 83 ec 20 48 8b d9 48
+0x00007ffb09871a6a:   8d 0d 10 48 00 00 e8 bf 0c 00 00 83 6b 08 01 75
+0x00007ffb09871a7a:   24 48 8b d3 48 8d 0d 93 45 00 00 e8 42 08 00 00
+0x00007ffb09871a8a:   48 8b cb e8 ca fe ff ff ba 78 00 00 00 48 8b cb
+0x00007ffb09871a9a:   e8 c5 0e 00 00 48 8d 0d da 47 00 00 48 83 c4 20
+0x00007ffb09871aaa:   5b e9 8c 0c 00 00 48 89 5c 24 08 48 89 74 24 10
+0x00007ffb09871aba:   57 48 83 ec 20 41 8b f1 4c 8b c9 48 8b fa 4d 85
+0x00007ffb09871aca:   c0 74 72 85 f6 74 6e 44 8a 12 48 8d 5a 01 48 8b
+0x00007ffb09871ada:   d3 b8 93 01 00 01 eb 12 69 c0 93 01 00 01 41 0f
+0x00007ffb09871aea:   b6 ca 44 8a 12 33 c1 48 ff c2 45 84 d2 75 e9 33
+0x00007ffb09871afa:   d2 0f ba f0 1f f7 f6 49 8b 01 49 8b c9 48 63 d2
+0x00007ffb09871b0a:   41 8b 14 90 ff 50 08 85 c0 7e 24 8a 0f eb 10 69
+0x00007ffb09871b1a:   c0 93 01 00 01 0f b6 c9 33 c1 8a 0b 48 ff c3 84
+0x00007ffb09871b2a:   c9 75 ec 0f ba f0 1f 33 d2 f7 f6 8b c2 eb 09 79
+0x00007ffb09871b3a:   04 f7 d0 eb 03 83 c8 ff 48 8b 5c 24 30 48 8b 74
+0x00007ffb09871b4a:   24 38 48 83 c4 20 5f c3 cc cc 48 89 5c 24 08 48
+0x00007ffb09871b5a:   89 74 24 10 57 48 83 ec 20 48 8b f1 48 8d 0d 13
+0x00007ffb09871b6a:   47 00 00 e8 c2 0b 00 00 33 ff 39 3d 9e 44 00 00
+0x00007ffb09871b7a:   76 24 48 8b 05 9d 44 00 00 48 8b d6 48 8b 1c f8
+0x00007ffb09871b8a:   48 8b 0b e8 78 1f 00 00 85 c0 74 2b ff c7 3b 3d
+0x00007ffb09871b9a:   7a 44 00 00 72 dc 33 db 48 8d 0d d7 46 00 00 e8
+0x00007ffb09871baa:   8e 0b 00 00 48 8b 74 24 38 48 8b c3 48 8b 5c 24
+0x00007ffb09871bba:   30 48 83 c4 20 5f c3 ff 43 08 eb dc cc cc 48 89
+0x00007ffb09871bca:   5c 24 08 48 89 74 24 10 57 48 83 ec 20 48 8b d9
+0x00007ffb09871bda:   48 8b f2 48 8b 49 10 49 8b f8 8b 53 30 48 8b 01
+0x00007ffb09871bea:   ff 50 20 4c 8b 43 50 48 8b d6 48 8b 4b 10 44 8b
+0x00007ffb09871bfa:   c8 e8 b0 fe ff ff 83 f8 ff 74 39 48 8b 4b 10 48
+
+
+
+---------------  P R O C E S S  ---------------
+
+VM state: not at safepoint (not fully initialized)
+
+VM Mutex/Monitor currently owned by a thread: None
+
+CDS archive(s) mapped at: [0x0000000000000000-0x0000000000000000-0x0000000000000000), size 0, SharedBaseAddress: 0x0000000800000000, ArchiveRelocationMode: 1.
+Narrow klass base: 0x0000000000000000, Narrow klass shift: 0, Narrow klass range: 0x0
+
+GC Precious Log:
+<Not initialized>
+
+
+Dynamic libraries:
+0x00007ff79dcd0000 - 0x00007ff79dd46000 	C:\Users\Skyhanry\AppData\Local\JetBrains\CLion2026.2\acp-agents\junie\2698.3.0\junie\junie.exe
+0x00007ffb1f8c0000 - 0x00007ffb1fb26000 	C:\WINDOWS\SYSTEM32\ntdll.dll
+0x00007ffb1d5f0000 - 0x00007ffb1d6b9000 	C:\WINDOWS\System32\KERNEL32.DLL
+0x00007ffb1cd80000 - 0x00007ffb1d17e000 	C:\WINDOWS\System32\KERNELBASE.dll
+0x00007ffb1da00000 - 0x00007ffb1dbc7000 	C:\WINDOWS\System32\USER32.dll
+0x00007ffb1d2f0000 - 0x00007ffb1d317000 	C:\WINDOWS\System32\win32u.dll
+0x00007ffb1d830000 - 0x00007ffb1d85b000 	C:\WINDOWS\System32\GDI32.dll
+0x00007ffb1cb90000 - 0x00007ffb1ccba000 	C:\WINDOWS\System32\gdi32full.dll
+0x00007ffb1cae0000 - 0x00007ffb1cb83000 	C:\WINDOWS\System32\msvcp_win.dll
+0x00007ffb1d190000 - 0x00007ffb1d2dc000 	C:\WINDOWS\System32\ucrtbase.dll
+0x00007ffb1ef00000 - 0x00007ffb1f692000 	C:\WINDOWS\System32\SHELL32.dll
+0x00007ffb1e780000 - 0x00007ffb1e7b2000 	C:\WINDOWS\System32\IMM32.DLL
+0x00007ffb1e960000 - 0x00007ffb1ea57000 	C:\WINDOWS\System32\shcore.dll
+0x00007ffaa70c0000 - 0x00007ffaa70d8000 	C:\Users\Skyhanry\AppData\Local\JetBrains\CLion2026.2\acp-agents\junie\2698.3.0\junie\runtime\bin\jli.dll
+0x00007ffafe6d0000 - 0x00007ffafe962000 	C:\WINDOWS\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.8875_none_3e0d5d42e32fe9dd\COMCTL32.dll
+0x00007ffb1e8b0000 - 0x00007ffb1e959000 	C:\WINDOWS\System32\msvcrt.dll
+0x00007ffaa70a0000 - 0x00007ffaa70be000 	C:\Users\Skyhanry\AppData\Local\JetBrains\CLion2026.2\acp-agents\junie\2698.3.0\junie\runtime\bin\VCRUNTIME140.dll
+0x00007ffb17ad0000 - 0x00007ffb17adc000 	C:\Users\Skyhanry\AppData\Local\JetBrains\CLion2026.2\acp-agents\junie\2698.3.0\junie\runtime\bin\vcruntime140_1.dll
+0x00007ffaa7260000 - 0x00007ffaa72e9000 	C:\Users\Skyhanry\AppData\Local\JetBrains\CLion2026.2\acp-agents\junie\2698.3.0\junie\runtime\bin\msvcp140.dll
+0x00007ffaa18a0000 - 0x00007ffaa266e000 	C:\Users\Skyhanry\AppData\Local\JetBrains\CLion2026.2\acp-agents\junie\2698.3.0\junie\runtime\bin\server\jvm.dll
+0x00007ffb1dc20000 - 0x00007ffb1dcd7000 	C:\WINDOWS\System32\ADVAPI32.dll
+0x00007ffb1d780000 - 0x00007ffb1d82a000 	C:\WINDOWS\System32\sechost.dll
+0x00007ffb1e1f0000 - 0x00007ffb1e308000 	C:\WINDOWS\System32\RPCRT4.dll
+0x00007ffb1e310000 - 0x00007ffb1e390000 	C:\WINDOWS\System32\WS2_32.dll
+0x00007ffb1c940000 - 0x00007ffb1c99e000 	C:\WINDOWS\SYSTEM32\POWRPROF.dll
+0x00007ffb12f10000 - 0x00007ffb12f46000 	C:\WINDOWS\SYSTEM32\WINMM.dll
+0x00007ffb19b10000 - 0x00007ffb19b1b000 	C:\WINDOWS\SYSTEM32\VERSION.dll
+0x00007ffb1c920000 - 0x00007ffb1c934000 	C:\WINDOWS\SYSTEM32\UMPDC.dll
+0x00007ffb1b780000 - 0x00007ffb1b79b000 	C:\WINDOWS\SYSTEM32\kernel.appcore.dll
+0x00007ffb09870000 - 0x00007ffb0987a000 	C:\Users\Skyhanry\AppData\Local\JetBrains\CLion2026.2\acp-agents\junie\2698.3.0\junie\runtime\bin\jimage.dll
+0x00007ffb13330000 - 0x00007ffb13572000 	C:\WINDOWS\SYSTEM32\DBGHELP.DLL
+0x00007ffb1ea60000 - 0x00007ffb1ede3000 	C:\WINDOWS\System32\combase.dll
+0x00007ffb1e7c0000 - 0x00007ffb1e899000 	C:\WINDOWS\System32\OLEAUT32.dll
+0x00007ffaff760000 - 0x00007ffaff79b000 	C:\WINDOWS\SYSTEM32\dbgcore.DLL
+0x00007ffb1ccc0000 - 0x00007ffb1cd6c000 	C:\WINDOWS\System32\bcryptPrimitives.dll
+
+JVMTI agents: none
+
+dbghelp: loaded successfully - version: 4.0.5 - missing functions: none
+symbol engine: initialized successfully - sym options: 0x614 - pdb path: .;C:\Users\Skyhanry\AppData\Local\JetBrains\CLion2026.2\acp-agents\junie\2698.3.0\junie;C:\WINDOWS\SYSTEM32;C:\Users\Skyhanry\AppData\Local\JetBrains\CLion2026.2\acp-agents\junie\2698.3.0\junie\runtime\bin;C:\WINDOWS\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.8875_none_3e0d5d42e32fe9dd;C:\Users\Skyhanry\AppData\Local\JetBrains\CLion2026.2\acp-agents\junie\2698.3.0\junie\runtime\bin\server
+
+VM Arguments:
+java_command: <unknown>
+java_class_path (initial): <not set>
+Launcher Type: SUN_STANDARD
+
+[Global flags]
+     bool UseLargePagesIndividualAllocation        = false                                  {pd product} {ergonomic}
+
+Logging:
+Log output configuration:
+ #0: stdout all=warning uptime,level,tags foldmultilines=false
+ #1: stderr all=off uptime,level,tags foldmultilines=false
+
+Release file:
+<release file has not been read>
+Environment Variables:
+JAVA_HOME=C:\Program Files\Eclipse Adoptium\jdk-25.0.3.9-hotspot\
+PATH=C:\Program Files\Eclipse Adoptium\jdk-25.0.3.9-hotspot\bin;C:\Users\Skyhanry\AppData\Local\Programs\Python\Python314\Scripts\;C:\Users\Skyhanry\AppData\Local\Programs\Python\Python314\;C:\Program Files\Eclipse Adoptium\jdk-25.0.3.9-hotspot\\bin;C:\Users\Skyhanry\AppData\Local\Programs\Eclipse Adoptium\jdk-17.0.15.6-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files\cursor\resources\app\bin;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\Program Files\Bandizip\;C:\Users\Skyhanry\AppData\Local\Muse Hub\lib;C:\Users\Skyhanry\Desktop\hanry\편집\ffmpeg-8.0.1-essentials_build\bin;C:\Users\Skyhanry\Desktop\hanry\programming\mingw64\bin;C:\Program Files\WorldPainter;C:\Program Files\qemu;C:\Users\Skyhanry\AppData\Roaming\apache-maven-3.9.14\bin;C:\Program Files\dotnet\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files\Go\bin;Z:\zig;C:\Program Files\playit_gg\bin\;C:\Program Files\Eclipse Adoptium\jdk-25.0.3.9-hotspot\bin;C:\Users\Skyhanry\AppData\Local\Programs\Python\Python314\Scripts\;C:\Users\Skyhanry\AppData\Local\Programs\Python\Python314\;C:\Program Files\Eclipse Adoptium\jdk-25.0.3.9-hotspot\\bin;C:\Users\Skyhanry\AppData\Local\Programs\Eclipse Adoptium\jdk-17.0.15.6-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files\cursor\resources\app\bin;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\Program Files\Bandizip\;C:\Users\Skyhanry\AppData\Local\Muse Hub\lib;C:\Users\Skyhanry\Desktop\hanry\편집\ffmpeg-8.0.1-essentials_build\bin;C:\Users\Skyhanry\Desktop\hanry\programming\mingw64\bin;C:\Program Files\WorldPainter;C:\Program Files\qemu;C:\Users\Skyhanry\Ap;C:\Users\Skyhanry\Desktop\Astra\bin;C:\Users\Skyhanry\AppData\Roaming\npm;C:\Users\Skyhanry\AppData\Local\JetBrains\CLion2026.2\acp-agents\junie\2698.3.0\junie\app
+USERNAME=Skyhanry
+OS=Windows_NT
+PROCESSOR_IDENTIFIER=AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD
+TMP=C:\Users\Skyhanry\AppData\Local\Temp
+TEMP=C:\Users\Skyhanry\AppData\Local\Temp
+
+
+
+
+Periodic native trim disabled
+
+JNI global refs:
+JNI global refs: 0, weak refs: 0
+
+JNI global refs memory usage: 0, weak refs: 0
+
+Process memory usage:
+Resident Set Size: 11836K (0% of 16088420K total physical memory with 1348800K free physical memory)
+
+OOME stack traces (most recent first):
+Classloader memory used:
+Not available (crashed in non-Java thread)
+---------------  S Y S T E M  ---------------
+
+OS:
+ Windows 11 , 64 bit Build 26100 (10.0.26100.8875)
+OS uptime: 0 days 3:02 hours
+
+CPU: total 12 (initial active 0) 
+Processor Information for the first 12 processors :
+  Max Mhz: 3900, Current Mhz: 3900, Mhz Limit: 3900
+
+Memory: 4k page, system-wide physical 15711M (1317M free)
+TotalPageFile size 21646M (AvailPageFile size 5297M)
+current process WorkingSet (physical memory assigned to process): 11M, peak: 11M
+current process commit charge ("private bytes"): 3M, peak: 3M
+
+vm_info: OpenJDK 64-Bit Server VM (21.0.11+1-b1163.116) for windows-amd64 JRE (21.0.11+1-b1163.116), built on 2026-04-30 by "builduser" with MS VC++ 17.14 (VS2022)
+
+END.

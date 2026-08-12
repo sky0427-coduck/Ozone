@@ -19,3 +19,4 @@
     wait... 100% find
     your [ lan card ] was broken.
     
+# hardware

@@ -24,6 +24,7 @@ add_executable(ozone cli/src/main.cpp
         cli/src/commands/hardware/cpu.cpp
         cli/src/commands/hardware/memory.cpp
         cli/src/commands/hardware/storage.cpp
+        cli/src/commands/detect/detect.cpp
 )
 
 file(READ "${CMAKE_CURRENT_SOURCE_DIR}/version.json" JSON_FILE_CONTENT)
