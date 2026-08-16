@@ -10,4 +10,6 @@ void detect()
     scanMalware();
     scanRegistry();
     scanPerformanceIssues();
+    bluescreen();
+    non_request();
 }

@@ -1,7 +1,13 @@
 #include <iostream>
 #include <string>
+#include <fstream>
+#include <sstream>
+#include <filesystem>
 #include "version.h"
+#include "include/colors.hpp"
 #include "include/commands.hpp"
+
+namespace fs = std::filesystem;
 
 #ifdef _WIN32
 #include <windows.h>
@@ -67,7 +73,7 @@ int main(int argc, char* argv[]) {
         {
             detect();
         }
-        else if(strcmp(argv[2], "malware") == 0)
+        else if(strcmp(argv[2], "malware") == 0 || strcmp(argv[2], "virus") == 0)
         {
             scanMalware();
         }
@@ -85,6 +91,42 @@ int main(int argc, char* argv[]) {
         }
         else if(strcmp(argv[2], "request") == 0 || strcmp(argv[2], "nonrequest") == 0) {
             non_request();
+        }
+    }
+
+    else if (command == "file" || command == "filesystem" || command == "fs")
+    {
+        if (argc == 2)
+        {
+            scanThisDirectory();
+        }
+        else if (strcmp(argv[2], "--select") == 0)
+        {
+            std::string selected = selectFile();
+
+            if (!selected.empty())
+                scanFile(fs::path(selected));
+        }
+        else
+        {
+            fs::path target = argv[2];
+
+            if (!fs::exists(target))
+            {
+                std::cout << "Path does not exist.\n";
+            }
+            else if (fs::is_directory(target))
+            {
+                scanDirectory(target);
+            }
+            else if (fs::is_regular_file(target))
+            {
+                scanFile(target);
+            }
+            else
+            {
+                std::cout << "Unsupported filesystem object.\n";
+            }
         }
     }
 
